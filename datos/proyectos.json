@@ -1,0 +1,1030 @@
+{
+  "_ayuda": "Una entrada por desarrollo. Las fotos van en fotos/<slug>/ (si hay una llamada portada.*, se usa de tapa). Campos opcionales: cuota_desde, precio_desde, lotes_desde, ubicacion, caracteristicas, rotulo, mostrar_agencia, galeria ('fotos' o 'flyers'). activo:false lo oculta sin borrarlo. 'listado' son loteamientos sin ficha propia: solo suman a la página de su zona (nombre, zona, agencia, cuota_desde). 'zonas' dice a qué departamento pertenece cada zona.",
+  "actualizado": "2026-12-26",
+  "proyectos": [
+    {
+      "slug": "altos-nativo",
+      "nombre": "Altos Nativo",
+      "tipo": "Barrio cerrado",
+      "zona": "Altos",
+      "agencia": "",
+      "resumen": "Barrio cerrado de 44 lotes en Altos, a 50 km de Asunción.",
+      "descripcion": "Un barrio cerrado chico, de 44 lotes, a 200 metros de Aqua Village. Pensado para quien quiere salir de la ciudad sin alejarse demasiado: naturaleza, espacios comunes y seguridad, a menos de una hora de Asunción.",
+      "rotulo": [
+        [
+          "Ubicación",
+          "Altos"
+        ],
+        [
+          "Lotes",
+          "44"
+        ],
+        [
+          "Desde Asunción",
+          "50 km"
+        ],
+        [
+          "Referencia",
+          "A 200 m de Aqua Village"
+        ]
+      ],
+      "galeria": "flyers",
+      "alts": [
+        "Portada de Altos Nativo, barrio cerrado",
+        "Presentación del barrio",
+        "Qué incluye el proyecto",
+        "Ubicación y accesos",
+        "Lugares cercanos",
+        "Conocé el proyecto",
+        "Imágenes del barrio",
+        "Más imágenes del barrio",
+        "Plano de lotes",
+        "Comparativo con otros barrios cerrados"
+      ],
+      "activo": true
+    },
+    {
+      "slug": "terruno-i",
+      "nombre": "Terruño I",
+      "tipo": "Loteamiento",
+      "zona": "Nueva Italia",
+      "agencia": "Taita",
+      "cuota_desde": 650000,
+      "resumen": "Lotes a metros de la ruta Carapeguá – Nueva Italia, ideales para la primera vivienda.",
+      "descripcion": "Terruño I está a metros de la ruta Carapeguá – Nueva Italia, en una zona que viene creciendo año a año. Es una buena opción si estás buscando tu primer terreno para construir tu casa, o una casa quinta con espacio y tranquilidad.",
+      "caracteristicas": [
+        [
+          "Calles internas",
+          "Listas para transitar y empezar a construir."
+        ],
+        [
+          "Agua y luz",
+          "Servicios básicos disponibles en el loteamiento."
+        ],
+        [
+          "Sobre ruta",
+          "A metros de la ruta Carapeguá – Nueva Italia."
+        ],
+        [
+          "Zona en crecimiento",
+          "Una inversión que se valoriza con el desarrollo de la zona."
+        ]
+      ],
+      "ubicacion": [
+        -25.6121934,
+        -57.414367
+      ],
+      "activo": true
+    },
+    {
+      "slug": "terruno-ii",
+      "nombre": "Terruño II",
+      "tipo": "Loteamiento",
+      "zona": "Nueva Italia",
+      "agencia": "Taita",
+      "cuota_desde": 650000,
+      "lotes_desde": "12 × 30 m",
+      "resumen": "Lotes amplios desde 12 × 30 m, junto a la ruta Carapeguá – Nueva Italia.",
+      "descripcion": "Terruño II continúa el desarrollo de Terruño I, con lotes amplios desde 12 × 30 metros. Está a pocos metros de la ruta Carapeguá – Nueva Italia, con acceso directo y servicios cerca. Sirve tanto para vivienda propia como para casa quinta.",
+      "caracteristicas": [
+        [
+          "Lotes amplios",
+          "Desde 12 × 30 metros."
+        ],
+        [
+          "Calles internas",
+          "Ya trazadas dentro del loteamiento."
+        ],
+        [
+          "Sobre ruta",
+          "A metros de la ruta Carapeguá – Nueva Italia."
+        ],
+        [
+          "Zona en crecimiento",
+          "Una inversión que se valoriza con el desarrollo de la zona."
+        ]
+      ],
+      "ubicacion": [
+        -25.6130479,
+        -57.4159236
+      ],
+      "activo": true
+    },
+    {
+      "slug": "terruno-iii",
+      "nombre": "Terruño III",
+      "tipo": "Loteamiento",
+      "zona": "Nueva Italia",
+      "agencia": "Taita",
+      "cuota_desde": 680000,
+      "resumen": "La tercera etapa de Terruño, con agua, luz y calles internas.",
+      "descripcion": "Terruño III es la tercera etapa del desarrollo, a metros de la ruta Carapeguá – Nueva Italia. Tiene calles internas listas y servicios de agua y luz, así que podés empezar a construir sin vueltas.",
+      "caracteristicas": [
+        [
+          "Agua y luz",
+          "Servicios básicos disponibles."
+        ],
+        [
+          "Calles internas",
+          "Listas para transitar y construir."
+        ],
+        [
+          "Sobre ruta",
+          "A metros de la ruta Carapeguá – Nueva Italia."
+        ],
+        [
+          "Zona en crecimiento",
+          "Una inversión que se valoriza con el desarrollo de la zona."
+        ]
+      ],
+      "ubicacion": [
+        -25.6072817,
+        -57.413135
+      ],
+      "activo": true
+    },
+    {
+      "slug": "arandu-i",
+      "nombre": "Arandú I",
+      "tipo": "Loteamiento",
+      "zona": "Nueva Italia",
+      "agencia": "Taita",
+      "cuota_desde": 500000,
+      "resumen": "Lotes titulados con agua, luz y drenaje, cerca de escuelas y comercios.",
+      "descripcion": "Arandú I es un loteamiento ordenado en Nueva Italia, con lotes delimitados y titulados, y la infraestructura ya resuelta: calles, agua, luz y drenaje. Tiene escuelas y comercios cerca, así que funciona tanto para vivir como para invertir.",
+      "caracteristicas": [
+        [
+          "Lotes titulados",
+          "Medidas claras y documentación en regla."
+        ],
+        [
+          "Infraestructura",
+          "Calles trazadas, agua, luz y drenaje."
+        ],
+        [
+          "Todo cerca",
+          "Escuelas, comercios y vías principales."
+        ],
+        [
+          "Entorno planificado",
+          "Diseño urbano ordenado, con proyección de crecimiento."
+        ]
+      ],
+      "ubicacion": [
+        -25.6043284,
+        -57.4869974
+      ],
+      "activo": true
+    },
+    {
+      "slug": "itaugua-i",
+      "nombre": "Residencial Itauguá I",
+      "tipo": "Loteamiento",
+      "zona": "Itauguá",
+      "agencia": "Taita",
+      "cuota_desde": 960000,
+      "lotes_desde": "12 × 30 m",
+      "resumen": "Sobre la ruta Itauguá – Pirayú, con colectivos en la puerta.",
+      "descripcion": "Residencial Itauguá I está sobre la ruta Itauguá – Pirayú, en una zona ya urbanizada y con transporte público. Los lotes arrancan en 12 × 30 metros, con calles internas listas para construir.",
+      "caracteristicas": [
+        [
+          "Sobre ruta",
+          "Ruta Itauguá – Pirayú, con paso de colectivos."
+        ],
+        [
+          "Lotes amplios",
+          "Desde 12 × 30 metros."
+        ],
+        [
+          "Calles internas",
+          "Listas para transitar y construir."
+        ],
+        [
+          "Zona urbanizada",
+          "Un entorno que ya está en marcha."
+        ]
+      ],
+      "ubicacion": [
+        -25.4464717,
+        -57.3184853
+      ],
+      "activo": true
+    },
+    {
+      "slug": "itaugua-ii",
+      "nombre": "Residencial Itauguá II",
+      "tipo": "Loteamiento",
+      "zona": "Itauguá",
+      "agencia": "Taita",
+      "cuota_desde": 750000,
+      "lotes_desde": "12 × 30 m",
+      "resumen": "La segunda etapa sobre la ruta Itauguá – Pirayú, con acceso a colectivos.",
+      "descripcion": "Residencial Itauguá II es la segunda etapa sobre la ruta Itauguá – Pirayú, con transporte público y un entorno ya urbanizado. Lotes desde 12 × 30 metros, para vivienda propia o casa quinta.",
+      "caracteristicas": [
+        [
+          "Sobre ruta",
+          "Ruta Itauguá – Pirayú, con paso de colectivos."
+        ],
+        [
+          "Lotes amplios",
+          "Desde 12 × 30 metros."
+        ],
+        [
+          "Calles internas",
+          "Listas para transitar y construir."
+        ],
+        [
+          "Zona urbanizada",
+          "Un entorno que ya está en marcha."
+        ]
+      ],
+      "ubicacion": [
+        -25.4433909,
+        -57.3133363
+      ],
+      "activo": true
+    },
+    {
+      "slug": "loma-plata-i",
+      "nombre": "Residencial Loma Plata I",
+      "tipo": "Loteamiento",
+      "zona": "Loma Plata",
+      "agencia": "Taita",
+      "cuota_desde": 550000,
+      "lotes_desde": "480 m²",
+      "resumen": "Lotes desde 480 m² a cinco minutos del centro de Loma Plata.",
+      "descripcion": "Residencial Loma Plata I está a cinco minutos del centro de Loma Plata, en una de las zonas que más crece del Chaco. Los lotes arrancan en 480 m², con espacio de sobra para la casa, el patio y lo que venga.",
+      "caracteristicas": [
+        [
+          "Lotes grandes",
+          "Desde 480 m²."
+        ],
+        [
+          "Cerca del centro",
+          "A cinco minutos del centro de Loma Plata."
+        ],
+        [
+          "Calles internas",
+          "Listas para transitar."
+        ],
+        [
+          "Zona en crecimiento",
+          "Una inversión que se valoriza con el desarrollo de la zona."
+        ]
+      ],
+      "ubicacion": [
+        -22.5498182,
+        -59.8239459
+      ],
+      "activo": true
+    },
+    {
+      "slug": "loma-plata-ii",
+      "nombre": "Residencial Loma Plata II",
+      "tipo": "Loteamiento",
+      "zona": "Loma Plata",
+      "agencia": "Taita",
+      "cuota_desde": 375000,
+      "lotes_desde": "480 m²",
+      "resumen": "La cuota más accesible: lotes desde 480 m² cerca del centro de Loma Plata.",
+      "descripcion": "Residencial Loma Plata II es la segunda etapa del desarrollo, también a cinco minutos del centro de Loma Plata. Lotes desde 480 m² con la cuota más accesible de las propuestas, ideal para empezar.",
+      "caracteristicas": [
+        [
+          "Lotes grandes",
+          "Desde 480 m²."
+        ],
+        [
+          "Cerca del centro",
+          "A cinco minutos del centro de Loma Plata."
+        ],
+        [
+          "Calles internas",
+          "Listas para transitar."
+        ],
+        [
+          "Cuota accesible",
+          "Una de las cuotas más bajas para tener tu terreno."
+        ]
+      ],
+      "ubicacion": [
+        -22.5659088,
+        -59.8176415
+      ],
+      "activo": true
+    },
+    {
+      "slug": "senderos-del-este",
+      "nombre": "Senderos del Este",
+      "tipo": "Loteamiento",
+      "zona": "Hernandarias",
+      "agencia": "ABAS",
+      "resumen": "Posesión inmediata, agua y luz, sobre rutas pavimentadas.",
+      "descripcion": "Senderos del Este es uno de los lanzamientos más nuevos en Hernandarias. Tiene agua potable y luz, acceso por rutas pavimentadas y posesión inmediata: comprás y ya podés empezar.",
+      "caracteristicas": [
+        [
+          "Posesión inmediata",
+          "Empezás a usar tu lote desde el primer día."
+        ],
+        [
+          "Agua y luz",
+          "Servicios garantizados."
+        ],
+        [
+          "Rutas pavimentadas",
+          "Acceso cómodo todo el año."
+        ],
+        [
+          "Cuotas flexibles",
+          "Planes que se adaptan a tu presupuesto."
+        ]
+      ],
+      "activo": true
+    },
+    {
+      "slug": "corredor-del-este",
+      "nombre": "Corredor del Este",
+      "tipo": "Loteamiento",
+      "zona": "Hernandarias",
+      "agencia": "ABAS",
+      "resumen": "Cerca del Refugio Tati Yupi, el Hospital Distrital y la Nueva Costanera.",
+      "descripcion": "Corredor del Este está en Hernandarias, cerca de la Nueva Costanera, del Hospital Distrital y del Refugio Tati Yupi. Una zona con todo a mano y mucho verde alrededor.",
+      "caracteristicas": [
+        [
+          "Bien ubicado",
+          "Cerca de la Nueva Costanera."
+        ],
+        [
+          "Servicios cerca",
+          "A pasos del Hospital Distrital."
+        ],
+        [
+          "Naturaleza",
+          "Junto al Refugio Tati Yupi."
+        ]
+      ],
+      "activo": true,
+      "cuota_desde": 410000
+    },
+    {
+      "slug": "la-paloma",
+      "nombre": "Residencial La Paloma",
+      "tipo": "Loteamiento",
+      "zona": "Minga Guazú",
+      "agencia": "ABAS",
+      "resumen": "Sobre la Ruta PY02, en Minga Guazú.",
+      "descripcion": "Residencial La Paloma está sobre la Ruta PY02, en el km 28 de Minga Guazú, uno de los corredores que más crece en Alto Paraná. Tiene árboles nativos en todo el predio y calles ya abiertas. Buena opción para vivir o invertir con acceso directo a la ruta.",
+      "caracteristicas": [
+        [
+          "Sobre ruta",
+          "Acceso directo por la Ruta PY02, km 28."
+        ],
+        [
+          "Árboles nativos",
+          "Un predio con sombra y verde."
+        ],
+        [
+          "Calles abiertas",
+          "Listas para transitar."
+        ],
+        [
+          "Zona en crecimiento",
+          "Un corredor que se valoriza año a año."
+        ]
+      ],
+      "activo": true,
+      "cuota_desde": 700000,
+      "ubicacion": [
+        -25.48278,
+        -54.87247
+      ]
+    },
+    {
+      "slug": "lomas-de-tucangua",
+      "nombre": "Lomas de Tucanguá",
+      "tipo": "Loteamiento",
+      "zona": "Altos",
+      "agencia": "ABAS",
+      "resumen": "Lotes en las lomas de Altos, con cuotas accesibles.",
+      "descripcion": "Lomas de Tucanguá está en Altos, rodeado de verde y a menos de una hora de Asunción. Ideal para una casa quinta o para salir de la ciudad sin alejarte demasiado.",
+      "caracteristicas": [
+        [
+          "Entorno natural",
+          "El paisaje de la Cordillera."
+        ],
+        [
+          "Cerca de Asunción",
+          "A menos de una hora."
+        ]
+      ],
+      "activo": true,
+      "cuota_desde": 430000,
+      "ubicacion": [
+        -25.29783,
+        -57.20511
+      ]
+    },
+    {
+      "slug": "la-candelaria",
+      "nombre": "La Candelaria",
+      "tipo": "Loteamiento",
+      "zona": "Paraguarí",
+      "agencia": "ABAS",
+      "resumen": "Lanzamiento a 10 minutos del centro histórico de Paraguarí.",
+      "descripcion": "La Candelaria es un lanzamiento a diez minutos del centro histórico de Paraguarí, en un predio con árboles grandes, mucho verde y los cerros de fondo. Tiene un acceso empedrado y, al ser nuevo, hay más lotes para elegir la mejor ubicación.",
+      "caracteristicas": [
+        [
+          "Lanzamiento",
+          "Más lotes para elegir."
+        ],
+        [
+          "Acceso empedrado",
+          "Entrada lista para todo el año."
+        ],
+        [
+          "Árboles nativos",
+          "Sombra y verde en todo el predio."
+        ],
+        [
+          "Cerca del centro",
+          "A 10 minutos del centro histórico."
+        ]
+      ],
+      "activo": true,
+      "cuota_desde": 270000,
+      "ubicacion": [
+        -25.63109,
+        -57.20849
+      ]
+    },
+    {
+      "slug": "la-capilla",
+      "nombre": "Urbanización La Capilla",
+      "tipo": "Loteamiento",
+      "zona": "Altos",
+      "agencia": "ABAS",
+      "resumen": "Lotes amplios en Altos.",
+      "descripcion": "La Capilla es una urbanización en Altos con lotes amplios, pensada para quien busca espacio, verde y tranquilidad cerca de Asunción.",
+      "caracteristicas": [
+        [
+          "Lotes amplios",
+          "Espacio para la casa y el patio."
+        ],
+        [
+          "Entorno natural",
+          "El paisaje de la Cordillera."
+        ]
+      ],
+      "activo": true,
+      "cuota_desde": 300000
+    },
+    {
+      "slug": "mirador-de-tobati",
+      "nombre": "Mirador de Tobatí",
+      "tipo": "Loteamiento",
+      "zona": "Tobatí",
+      "agencia": "ABAS",
+      "resumen": "Lotes con vista en Tobatí, Cordillera.",
+      "descripcion": "Mirador de Tobatí está al pie de los cerros de Tobatí, con una vista abierta a la sierra. Calles abiertas, tendido eléctrico y muchas opciones para elegir, con cuotas de las más accesibles de la zona. Ideal para una casa de descanso o para vivir rodeado de naturaleza.",
+      "caracteristicas": [
+        [
+          "Vista a los cerros",
+          "Frente a la sierra de Tobatí."
+        ],
+        [
+          "Luz eléctrica",
+          "Tendido ya instalado."
+        ],
+        [
+          "Muchas opciones",
+          "Uno de los desarrollos con más lotes para elegir."
+        ],
+        [
+          "Cuota accesible",
+          "De las más bajas para tener tu terreno."
+        ]
+      ],
+      "activo": true,
+      "cuota_desde": 250000,
+      "ubicacion": [
+        -25.27392,
+        -57.10874
+      ]
+    },
+    {
+      "slug": "los-oleros",
+      "nombre": "Los Oleros",
+      "tipo": "Loteamiento",
+      "zona": "Tobatí",
+      "agencia": "ABAS",
+      "resumen": "Entorno natural con árboles frutales, en Tobatí.",
+      "descripcion": "Los Oleros está en Tobatí, en un entorno natural con árboles frutales. Ideal para una casa quinta o un lugar de descanso en la Cordillera.",
+      "caracteristicas": [
+        [
+          "Árboles frutales",
+          "Un entorno natural y productivo."
+        ],
+        [
+          "Cordillera",
+          "Sierras y tranquilidad."
+        ]
+      ],
+      "activo": true,
+      "cuota_desde": 280000
+    },
+    {
+      "slug": "maria-luisa-1",
+      "nombre": "María Luisa 1",
+      "tipo": "Loteamiento",
+      "zona": "Yaguarón",
+      "agencia": "Status Quota",
+      "cuota_desde": 500000,
+      "resumen": "Calles empedradas y luz eléctrica, en Yaguarón.",
+      "descripcion": "María Luisa 1 está en Yaguarón, con calles abiertas y empedradas y luz eléctrica. Un loteamiento listo para empezar a construir, en una ciudad tranquila y con historia.",
+      "caracteristicas": [
+        [
+          "Calles empedradas",
+          "Abiertas y empedradas."
+        ],
+        [
+          "Luz eléctrica",
+          "Servicio disponible."
+        ]
+      ],
+      "activo": true
+    },
+    {
+      "slug": "san-rafael-2",
+      "nombre": "San Rafael 2",
+      "tipo": "Loteamiento",
+      "zona": "Yaguarón",
+      "agencia": "Status Quota",
+      "cuota_desde": 500000,
+      "resumen": "Calles empedradas y luz eléctrica, en Yaguarón.",
+      "descripcion": "San Rafael 2 está en Yaguarón, con calles abiertas y empedradas y luz eléctrica. Una opción lista para construir tu casa.",
+      "caracteristicas": [
+        [
+          "Calles empedradas",
+          "Abiertas y empedradas."
+        ],
+        [
+          "Luz eléctrica",
+          "Servicio disponible."
+        ]
+      ],
+      "activo": true
+    },
+    {
+      "slug": "parque-don-elias",
+      "nombre": "Parque Don Elías",
+      "tipo": "Loteamiento",
+      "zona": "Itauguá",
+      "agencia": "ABAS",
+      "cuota_desde": 300000,
+      "resumen": "Lotes con mucho verde y palmeras, con acceso desde ruta asfaltada en Itauguá.",
+      "descripcion": "Parque Don Elías está en Itauguá, con entrada directa desde una ruta asfaltada. El predio tiene mucho verde, palmeras y árboles nativos, y la calle principal ya cuenta con tendido eléctrico. Una de las opciones con más lotes para elegir en la zona.",
+      "caracteristicas": [
+        [
+          "Acceso asfaltado",
+          "Entrada directa desde la ruta."
+        ],
+        [
+          "Luz eléctrica",
+          "Tendido ya instalado."
+        ],
+        [
+          "Mucho verde",
+          "Palmeras y árboles nativos."
+        ],
+        [
+          "Muchas opciones",
+          "Uno de los desarrollos con más lotes en Itauguá."
+        ]
+      ],
+      "ubicacion": [
+        -25.37289,
+        -57.35916
+      ],
+      "activo": true
+    },
+    {
+      "slug": "reserva-del-paraiso",
+      "nombre": "Reserva del Paraíso",
+      "tipo": "Loteamiento",
+      "zona": "Piribebuy",
+      "agencia": "ABAS",
+      "cuota_desde": 220000,
+      "resumen": "Dos etapas en Piribebuy, con casas ya construidas y luz eléctrica.",
+      "descripcion": "Reserva del Paraíso está en Piribebuy, en dos etapas, con una calle central y tendido eléctrico. Ya hay vecinos con sus casas construidas, rodeado de campo y monte. Tiene una de las cuotas más bajas para empezar.",
+      "caracteristicas": [
+        [
+          "Dos etapas",
+          "Reserva del Paraíso I y II."
+        ],
+        [
+          "Luz eléctrica",
+          "Tendido en todo el loteamiento."
+        ],
+        [
+          "Ya con vecinos",
+          "Casas construidas y en obra."
+        ],
+        [
+          "Cuota accesible",
+          "Desde las más bajas del listado."
+        ]
+      ],
+      "ubicacion": [
+        -25.47284,
+        -57.00578
+      ],
+      "activo": true
+    },
+    {
+      "slug": "centro-de-ita",
+      "nombre": "Residencial Centro de Itá",
+      "tipo": "Loteamiento",
+      "zona": "Itá",
+      "agencia": "ABAS",
+      "cuota_desde": 475000,
+      "resumen": "Cuatro etapas pegadas al casco urbano de Itá.",
+      "descripcion": "Residencial Centro de Itá está pegado al casco urbano de Itá, con la ciudad, los comercios y la ruta a pocas cuadras. Tiene cuatro etapas con distintas cuotas, en un entorno con mucho verde dentro de la ciudad. Ideal para vivir con todo a mano.",
+      "caracteristicas": [
+        [
+          "En la ciudad",
+          "Junto al casco urbano de Itá."
+        ],
+        [
+          "Cuatro etapas",
+          "Distintas ubicaciones y cuotas."
+        ],
+        [
+          "Todo a mano",
+          "Comercios, escuelas y ruta cerca."
+        ],
+        [
+          "Mucho verde",
+          "Árboles y espacios abiertos."
+        ]
+      ],
+      "ubicacion": [
+        -25.51881,
+        -57.36569
+      ],
+      "activo": true
+    },
+    {
+      "slug": "eucaliptos-de-piribebuy",
+      "nombre": "Eucaliptos de Piribebuy",
+      "tipo": "Loteamiento",
+      "zona": "Piribebuy",
+      "agencia": "ABAS",
+      "cuota_desde": 300000,
+      "resumen": "Sobre ruta asfaltada, con palmeras y un bosque de eucaliptos.",
+      "descripcion": "Eucaliptos de Piribebuy está sobre una ruta asfaltada, en un campo abierto con palmeras y un bosque de eucaliptos que le da el nombre. Calle central de acceso, tendido eléctrico y las lomas de la Cordillera de fondo. Una de las propuestas con más lotes disponibles.",
+      "caracteristicas": [
+        [
+          "Sobre ruta",
+          "Acceso asfaltado."
+        ],
+        [
+          "Paisaje",
+          "Palmeras, eucaliptos y lomas."
+        ],
+        [
+          "Luz eléctrica",
+          "Tendido ya instalado."
+        ],
+        [
+          "Muchas opciones",
+          "Uno de los desarrollos con más lotes para elegir."
+        ]
+      ],
+      "ubicacion": [
+        -25.51637,
+        -57.01875
+      ],
+      "activo": true
+    },
+    {
+      "slug": "vista-serrana",
+      "nombre": "Vista Serrana",
+      "tipo": "Loteamiento",
+      "zona": "Caacupé",
+      "agencia": "ABAS",
+      "cuota_desde": 290000,
+      "resumen": "Dos etapas en Caacupé, rodeadas de cerros y monte.",
+      "descripcion": "Vista Serrana está en Caacupé, al pie de los cerros y rodeado de monte. Tiene dos etapas con calles abiertas y tendido eléctrico, y ya hay vecinos construyendo. Ideal para una casa de descanso o para vivir en la Cordillera.",
+      "caracteristicas": [
+        [
+          "Vista a los cerros",
+          "Rodeado de sierra y monte."
+        ],
+        [
+          "Dos etapas",
+          "Vista Serrana I y II."
+        ],
+        [
+          "Luz eléctrica",
+          "Tendido ya instalado."
+        ],
+        [
+          "Ya con vecinos",
+          "Casas en obra."
+        ]
+      ],
+      "ubicacion": [
+        -25.44412,
+        -57.12133
+      ],
+      "activo": true
+    },
+    {
+      "slug": "terrazas-de-nueva-italia",
+      "nombre": "Terrazas de Nueva Italia",
+      "tipo": "Loteamiento",
+      "zona": "Nueva Italia",
+      "agencia": "ABAS",
+      "cuota_desde": 430000,
+      "resumen": "Junto a ruta asfaltada, con casas ya construidas y cerros de fondo.",
+      "descripcion": "Terrazas de Nueva Italia está junto a una ruta asfaltada, con calles abiertas y tendido eléctrico. Ya hay casas terminadas en el barrio, con los cerros de fondo. Uno de los desarrollos con más lotes disponibles en Nueva Italia.",
+      "caracteristicas": [
+        [
+          "Acceso asfaltado",
+          "Sobre ruta."
+        ],
+        [
+          "Luz eléctrica",
+          "Tendido en las calles."
+        ],
+        [
+          "Ya con vecinos",
+          "Casas terminadas en el barrio."
+        ],
+        [
+          "Muchas opciones",
+          "De los que más lotes tiene en la zona."
+        ]
+      ],
+      "ubicacion": [
+        -25.65036,
+        -57.44506
+      ],
+      "activo": true
+    },
+    {
+      "slug": "prados-de-pirayu",
+      "nombre": "Prados de Pirayú",
+      "tipo": "Loteamiento",
+      "zona": "Pirayú",
+      "agencia": "ABAS",
+      "cuota_desde": 340000,
+      "resumen": "Sobre ruta asfaltada, con oficina de ventas en el lugar.",
+      "descripcion": "Prados de Pirayú está sobre una ruta asfaltada, con calles internas, lapachos y los cerros de fondo. Tiene oficina de ventas en el mismo loteamiento, así que la visita es muy simple.",
+      "caracteristicas": [
+        [
+          "Sobre ruta",
+          "Acceso asfaltado."
+        ],
+        [
+          "Oficina en el lugar",
+          "Para visitar y ver los lotes."
+        ],
+        [
+          "Paisaje",
+          "Lapachos y cerros de fondo."
+        ],
+        [
+          "Calles internas",
+          "Ya abiertas."
+        ]
+      ],
+      "ubicacion": [
+        -25.49751,
+        -57.22556
+      ],
+      "activo": true
+    },
+    {
+      "slug": "los-lapachos-ii",
+      "nombre": "Los Lapachos II",
+      "tipo": "Loteamiento",
+      "zona": "Yaguarón",
+      "agencia": "ABAS",
+      "cuota_desde": 400000,
+      "resumen": "Lotes en medio del bosque, con calle interna asfaltada.",
+      "descripcion": "Los Lapachos II está en Yaguarón, en medio de un bosque de árboles nativos y eucaliptos, con calle interna asfaltada. Para quien busca sombra, naturaleza y tranquilidad.",
+      "caracteristicas": [
+        [
+          "Calle asfaltada",
+          "Acceso interno pavimentado."
+        ],
+        [
+          "En el bosque",
+          "Árboles nativos y eucaliptos."
+        ],
+        [
+          "Tranquilidad",
+          "Lejos del ruido."
+        ]
+      ],
+      "ubicacion": [
+        -25.57638,
+        -57.23406
+      ],
+      "activo": true
+    }
+  ],
+  "zonas": {
+    "Altos": "Cordillera",
+    "Atyrá": "Cordillera",
+    "Caacupé": "Cordillera",
+    "Loma Grande": "Cordillera",
+    "Piribebuy": "Cordillera",
+    "Tobatí": "Cordillera",
+    "Capiatá": "Central",
+    "Itá": "Central",
+    "Itauguá": "Central",
+    "Nueva Italia": "Central",
+    "Ypacaraí": "Central",
+    "Paraguarí": "Paraguarí",
+    "Pirayú": "Paraguarí",
+    "Yaguarón": "Paraguarí",
+    "Hernandarias": "Alto Paraná",
+    "Minga Guazú": "Alto Paraná",
+    "Coronel Oviedo": "Caaguazú",
+    "Katueté": "Canindeyú",
+    "Salto del Guairá": "Canindeyú",
+    "Loma Plata": "Boquerón",
+    "Itacurubí de la Cordillera": "Cordillera"
+  },
+  "listado": [
+    {
+      "nombre": "Terrabella",
+      "zona": "Salto del Guairá",
+      "agencia": "ABAS",
+      "nota": "La web de ABAS muestra Gs. 350/mes: revisar"
+    },
+    {
+      "nombre": "Los Pioneros",
+      "zona": "Salto del Guairá",
+      "agencia": "ABAS",
+      "cuota_desde": 600000
+    },
+    {
+      "nombre": "Vistas de Pirayú",
+      "zona": "Pirayú",
+      "agencia": "ABAS",
+      "cuota_desde": 280000
+    },
+    {
+      "nombre": "Los Lapachos",
+      "zona": "Yaguarón",
+      "agencia": "ABAS",
+      "cuota_desde": 260000
+    },
+    {
+      "nombre": "Villa Industrial Katueté",
+      "zona": "Katueté",
+      "agencia": "ABAS",
+      "nota": "La web de ABAS muestra Gs. 1.130/mes: revisar"
+    },
+    {
+      "nombre": "Las Tacuaras I",
+      "zona": "Nueva Italia",
+      "agencia": "ABAS",
+      "cuota_desde": 420000
+    },
+    {
+      "nombre": "Costa Salinares I",
+      "zona": "Capiatá",
+      "agencia": "ABAS",
+      "cuota_desde": 850000
+    },
+    {
+      "nombre": "La Quinta",
+      "zona": "Capiatá",
+      "agencia": "ABAS",
+      "cuota_desde": 900000
+    },
+    {
+      "nombre": "Vistas de Pirayú I",
+      "zona": "Pirayú",
+      "agencia": "ABAS",
+      "cuota_desde": 255000
+    },
+    {
+      "nombre": "Parques de Pirayú",
+      "zona": "Pirayú",
+      "agencia": "ABAS",
+      "cuota_desde": 485000
+    },
+    {
+      "nombre": "Brisas de Pedrozo",
+      "zona": "Ypacaraí",
+      "agencia": "ABAS",
+      "cuota_desde": 300000
+    },
+    {
+      "nombre": "Vistas de Pirayú III",
+      "zona": "Pirayú",
+      "agencia": "ABAS",
+      "cuota_desde": 180000
+    },
+    {
+      "nombre": "Vistas de Pirayú IV",
+      "zona": "Pirayú",
+      "agencia": "ABAS",
+      "cuota_desde": 180000
+    },
+    {
+      "nombre": "Itá Porá",
+      "zona": "Itá",
+      "agencia": "ABAS",
+      "cuota_desde": 375000
+    },
+    {
+      "nombre": "Parque Urbano de Altos",
+      "zona": "Altos",
+      "agencia": "ABAS",
+      "cuota_desde": 650000
+    },
+    {
+      "nombre": "Brisas de Nueva Italia III",
+      "zona": "Nueva Italia",
+      "agencia": "ABAS",
+      "cuota_desde": 580000
+    },
+    {
+      "nombre": "Brisas de Pedrozo I",
+      "zona": "Ypacaraí",
+      "agencia": "ABAS",
+      "cuota_desde": 415000
+    },
+    {
+      "nombre": "La Arboleda de Loma Grande",
+      "zona": "Loma Grande",
+      "agencia": "ABAS",
+      "cuota_desde": 580000
+    },
+    {
+      "nombre": "El Paso III",
+      "zona": "Pirayú",
+      "agencia": "ABAS",
+      "cuota_desde": 535000
+    },
+    {
+      "nombre": "El Paso V",
+      "zona": "Pirayú",
+      "agencia": "ABAS",
+      "cuota_desde": 650000
+    },
+    {
+      "nombre": "Aires de la Sierra",
+      "zona": "Caacupé",
+      "agencia": "ABAS",
+      "cuota_desde": 495000
+    },
+    {
+      "nombre": "Las Cumbres",
+      "zona": "Atyrá",
+      "agencia": "ABAS",
+      "cuota_desde": 250000
+    },
+    {
+      "nombre": "Brisas de Nueva Italia IV",
+      "zona": "Nueva Italia",
+      "agencia": "ABAS",
+      "cuota_desde": 490000
+    },
+    {
+      "nombre": "El Trapiche",
+      "zona": "Coronel Oviedo",
+      "agencia": "ABAS",
+      "cuota_desde": 270000
+    },
+    {
+      "nombre": "Autopista Sur III",
+      "zona": "Itá",
+      "agencia": "ABAS",
+      "cuota_desde": 300000
+    },
+    {
+      "nombre": "San Rafael 3",
+      "zona": "Itá",
+      "agencia": "Status Quota",
+      "cuota_desde": 650000
+    },
+    {
+      "nombre": "Brisas de Itacurubí",
+      "zona": "Itacurubí de la Cordillera",
+      "agencia": "Status Quota",
+      "cuota_desde": 350000
+    },
+    {
+      "nombre": "San Rafael 1",
+      "zona": "Yaguarón",
+      "agencia": "Status Quota",
+      "cuota_desde": 380000
+    }
+  ]
+}

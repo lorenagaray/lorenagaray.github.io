@@ -47,13 +47,45 @@ a{color:inherit}
 .rotulo dt{font-size:.78rem;color:var(--tinta-2)}
 .rotulo dd{font-family:var(--serif);font-size:1.05rem;margin-top:2px}
 
-/* Galería de piezas del desarrollo */
-.galeria{display:flex;flex-direction:column;gap:0}
-.galeria img{width:100%}
+/* Tapa del proyecto */
+.hero{max-width:640px;margin:0 auto}
+.hero img.tapa,.hero svg{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.tapa-dibujada{width:100%;height:auto;display:block}
+.tarjeta svg.tapa-dibujada{aspect-ratio:4/3}
+
+.comercializa{margin-top:6px;font-size:.85rem;color:var(--tinta-2)}
+.aviso{margin-top:14px;font-size:.82rem;color:var(--tinta-2)}
+.descripcion{margin-top:22px;font-size:1.02rem}
+.boton-linea{display:inline-block;margin-top:18px;text-decoration:none;border:1px solid var(--oro);padding:10px 16px;font-size:.92rem}
+
+/* Bloques de contenido */
+.bloque{padding:10px 0 34px}
+.bloque h2,.consulta h2{font-family:var(--serif);font-weight:400;font-size:1.35rem;line-height:1.25}
+.caracteristicas{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:18px 16px;margin-top:18px}
+.caracteristicas li{border-top:1.5px solid var(--oro);padding-top:10px}
+.caracteristicas h3{font-size:.95rem;font-weight:500}
+.caracteristicas p{font-size:.88rem;color:var(--tinta-2);margin-top:3px}
+.sin-fotos{color:var(--tinta-2);font-size:.92rem;border:1px dashed var(--linea);padding:16px}
+
+/* Galerías: flyers en columna o fotos en grilla */
+.galeria-flyers{max-width:640px;margin:0 auto;display:flex;flex-direction:column}
+.galeria-flyers img{width:100%}
+.galeria-fotos{max-width:640px;margin:0 auto 30px;display:grid;grid-template-columns:1fr 1fr;gap:4px}
+.galeria-fotos img{width:100%;aspect-ratio:1;object-fit:cover}
+.galeria-fotos img:first-child{grid-column:1/-1;aspect-ratio:4/3}
+
+/* Consulta con lote opcional */
+.consulta{padding:40px 0 10px}
+.consulta p{color:var(--tinta-2);margin-top:8px}
+.consulta label{display:block;margin-top:20px;font-size:.9rem;font-weight:500}
+.consulta label span{font-weight:400;color:var(--tinta-2)}
+.consulta input{display:block;width:100%;margin-top:8px;padding:13px 14px;font:inherit;font-size:1rem;
+  background:transparent;color:var(--tinta);border:1px solid var(--linea);border-radius:0}
+.consulta input:focus{outline:none;border-color:var(--oro)}
 
 /* Otras propuestas */
 .otras{padding:48px 0 8px}
-.otras h2,.cierre h2,.catalogo h1{font-family:var(--serif);font-weight:400;font-size:1.5rem;line-height:1.25}
+.otras h2,.catalogo h1{font-family:var(--serif);font-weight:400;font-size:1.5rem;line-height:1.25}
 .otras p.guia{color:var(--tinta-2);margin-top:6px}
 .tarjetas{list-style:none;display:grid;gap:30px;margin-top:28px}
 .tarjeta a{display:block;text-decoration:none}
@@ -61,12 +93,10 @@ a{color:inherit}
 .tarjeta .datos{padding:14px 2px 4px}
 .tarjeta h3{font-family:var(--serif);font-weight:400;font-size:1.2rem}
 .tarjeta .zona{color:var(--tinta-2);font-size:.92rem}
+.tarjeta .precio{font-size:.9rem;margin-top:4px;color:var(--oro)}
+.tarjeta[hidden]{display:none}
 .ver-todas{display:inline-block;margin-top:26px;text-decoration:none;border-bottom:1px solid var(--oro);padding-bottom:2px}
 
-/* Cierre con la asesora */
-.cierre{padding:52px 0 40px;text-align:center}
-.cierre img.iso{width:84px;margin:0 auto 18px}
-.cierre p{color:var(--tinta-2);max-width:34ch;margin:10px auto 0}
 .pie{padding:26px 0 130px;border-top:1px solid var(--linea);text-align:center;font-size:.85rem;color:var(--tinta-2)}
 .pie img{width:200px;margin:0 auto 12px}
 
@@ -83,4 +113,28 @@ a{color:inherit}
 .catalogo{padding:34px 0 10px}
 .catalogo p.guia{color:var(--tinta-2);margin-top:8px;max-width:40ch}
 .vacio{margin-top:24px;color:var(--tinta-2)}
+.filtros{display:flex;gap:8px;overflow-x:auto;margin:22px -20px 0;padding:2px 20px 6px;scrollbar-width:none}
+.filtros::-webkit-scrollbar{display:none}
+.chip{flex-shrink:0;font:inherit;font-size:.88rem;padding:8px 14px;background:transparent;color:var(--tinta);
+  border:1px solid var(--linea);border-radius:0;cursor:pointer}
+.chip.activo{background:var(--tinta);color:var(--papel);border-color:var(--tinta)}
+.orden{display:flex;align-items:center;gap:10px;margin-top:14px;font-size:.88rem;color:var(--tinta-2)}
+.orden select{font:inherit;font-size:.88rem;padding:6px 8px;background:transparent;color:var(--tinta);border:1px solid var(--linea)}
+@media (min-width:600px){.tarjetas{grid-template-columns:1fr 1fr;gap:30px 20px}}
+.otras .tarjetas{grid-template-columns:1fr}
 @media (prefers-reduced-motion:no-preference){ .tarjeta img{transition:opacity .2s} .tarjeta a:active img{opacity:.8} }
+.rotulo div:last-child:nth-child(odd){grid-column:1/-1;border-right:0}
+
+/* Zonas */
+.zonas{list-style:none;margin-top:18px;border-top:1px solid var(--linea)}
+.zona-fila[hidden]{display:none}
+.zona-fila a{display:grid;grid-template-columns:1fr auto;gap:2px 12px;padding:14px 2px;border-bottom:1px solid var(--linea);text-decoration:none}
+.zona-fila .nombre{font-family:var(--serif);font-size:1.15rem}
+.zona-fila .meta{grid-column:1;font-size:.85rem;color:var(--tinta-2)}
+.zona-fila .precio{grid-column:2;grid-row:1/3;align-self:center;font-size:.88rem;color:var(--oro);text-align:right}
+.ver-zona{display:block;margin-top:14px;font-size:.92rem;color:var(--tinta-2)}
+.lista-lotes{list-style:none;margin-top:14px;border-top:1px solid var(--linea)}
+.lista-lotes li{display:grid;grid-template-columns:1fr auto;align-items:center;gap:2px 14px;padding:12px 2px;border-bottom:1px solid var(--linea)}
+.lista-lotes .nombre{font-size:1rem}
+.lista-lotes .precio{grid-column:1;font-size:.85rem;color:var(--oro)}
+.lista-lotes .consultar{grid-column:2;grid-row:1/3;font-size:.88rem;text-decoration:none;border:1px solid var(--oro);padding:8px 12px;white-space:nowrap}
