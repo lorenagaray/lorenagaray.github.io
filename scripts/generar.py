@@ -150,8 +150,8 @@ def pagina_proyecto(p, todos, actualizado):
         ["Ubicación", lugar],
         ["Tipo", p["tipo"]],
         ["Lotes desde", p.get("lotes_desde")],
-        ["Cuotas desde" if p.get("cuota_desde") else "Precio desde",
-         gs(p["cuota_desde"]) if p.get("cuota_desde") else (gs(p["precio_desde"]) if p.get("precio_desde") else None)],
+        ["Cuotas desde" if p.get("cuota_desde") else ("Precio desde" if p.get("precio_desde") else "Cuotas"),
+         gs(p["cuota_desde"]) if p.get("cuota_desde") else (gs(p["precio_desde"]) if p.get("precio_desde") else "Consultá")],
     ] if r[1]]
     rot_html = "".join(f"<div><dt>{e(a)}</dt><dd>{e(b)}</dd></div>" for a, b in rotulo)
     aviso_precio = ('<p class="aviso">Precios referenciales, sujetos a cambios. '
